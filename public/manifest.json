@@ -1,0 +1,18 @@
+{
+  "name": "SAT Sprint",
+  "short_name": "SAT Sprint",
+  "start_url": "/sat-sprint/",
+  "scope": "/sat-sprint/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E1024",
+  "theme_color": "#0E1024",
+  "icons": [
+    {
+      "src": "/sat-sprint/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
