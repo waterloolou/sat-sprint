@@ -1,0 +1,829 @@
+[
+ {
+  "skill": "linear_eq_one_var",
+  "title": "Linear Equations in One Variable",
+  "whatItTests": "Solving equations like 3(x − 4) + 2 = 5x − 8, building one from a word problem, and spotting when an equation has one, zero, or infinitely many solutions. These are usually quick points — the goal is to get them right AND fast.",
+  "howToSolve": [
+   "Read what is asked first. If it asks for 2x + 3 instead of x, look for a shortcut (multiply or divide the whole equation).",
+   "Clear fractions or decimals immediately: multiply every term by the common denominator (or by 10/100).",
+   "Distribute, then combine like terms on each side.",
+   "Move all x-terms to one side and constants to the other, then divide.",
+   "Check in 5 seconds by plugging your answer back in — or let Desmos do it."
+  ],
+  "rules": [
+   {
+    "rule": "Do the same thing to both sides.",
+    "example": "4x − 7 = 13 → 4x = 20 → x = 5"
+   },
+   {
+    "rule": "Clear fractions with the LCD.",
+    "example": "x/3 + x/4 = 7 → (×12) 4x + 3x = 84 → x = 12"
+   },
+   {
+    "rule": "One solution: x-coefficients differ.",
+    "example": "2x + 1 = 5x − 8 → x = 3"
+   },
+   {
+    "rule": "No solution: same x-coefficient, different constants.",
+    "example": "3x + 2 = 3x − 5 → 2 = −5 (false)"
+   },
+   {
+    "rule": "Infinitely many: both sides identical.",
+    "example": "2(x + 3) = 2x + 6 → 6 = 6 (always true)"
+   }
+  ],
+  "commonTraps": [
+   "Distributing to only the first term: 3(x − 4) is 3x − 12, not 3x − 4.",
+   "Sign slips when moving terms across the equals sign.",
+   "Answering x when the question asks for an expression like 4x − 1.",
+   "For \"no solution\" questions, setting the constants equal instead of the x-coefficients."
+  ],
+  "workedExample": {
+   "prompt": "5(x − 2) + 3 = 2x + 14\nWhat is the value of x?",
+   "choices": [
+    "3",
+    "5",
+    "7",
+    "21"
+   ],
+   "answer": "7",
+   "walkthrough": "Distribute: 5x − 10 + 3 = 2x + 14, so 5x − 7 = 2x + 14. Subtract 2x: 3x − 7 = 14. Add 7: 3x = 21. Divide: x = 7. The trap choice 21 stops before dividing. Desmos: graph y = 5(x − 2) + 3 and y = 2x + 14; the intersection is at x = 7."
+  }
+ },
+ {
+  "skill": "linear_eq_two_var",
+  "title": "Linear Equations in Two Variables",
+  "whatItTests": "Working with equations like 4x + 3y = 24: finding points that satisfy them, intercepts and slope, solving for one variable, and interpreting the numbers in a real-world context.",
+  "howToSolve": [
+   "If a value of one variable is given, substitute it and solve for the other.",
+   "For intercepts, set the other variable to 0.",
+   "For slope, rewrite as y = mx + b (or use slope = −A/B for Ax + By = C).",
+   "In context, a coefficient is a \"per item\" rate and the constant is a total.",
+   "For \"which point is on the line,\" plug each choice in — first one that works wins."
+  ],
+  "rules": [
+   {
+    "rule": "Standard form slope: m = −A/B.",
+    "example": "6x + 2y = 10 → m = −6/2 = −3"
+   },
+   {
+    "rule": "x-intercept: set y = 0; y-intercept: set x = 0.",
+    "example": "6x + 2y = 10 → x-int (5/3, 0), y-int (0, 5)"
+   },
+   {
+    "rule": "Change in y = slope × change in x.",
+    "example": "m = −3, x increases by 4 → y decreases by 12"
+   }
+  ],
+  "commonTraps": [
+   "Forgetting the negative sign in −A/B.",
+   "Swapping which coefficient goes with which item in a word problem.",
+   "Setting the wrong variable to zero when finding an intercept."
+  ],
+  "workedExample": {
+   "prompt": "A store sells pens for $2 each and notebooks for $5 each. The equation 2p + 5n = 41 represents a purchase of p pens and n notebooks. If Kai bought 8 pens, how many notebooks did Kai buy?",
+   "answer": "5",
+   "walkthrough": "Substitute p = 8: 2(8) + 5n = 41 → 16 + 5n = 41 → 5n = 25 → n = 5. Trap: plugging 8 in for n instead of p gives a non-whole number of pens."
+  }
+ },
+ {
+  "skill": "linear_functions",
+  "title": "Linear Functions",
+  "whatItTests": "Using f(x) = mx + b: evaluating, finding slope and intercepts from points or tables, writing a function from a context, and interpreting slope and y-intercept with units.",
+  "howToSolve": [
+   "Find the slope from any two points: (y₂ − y₁)/(x₂ − x₁).",
+   "Find b by plugging one point into y = mx + b.",
+   "In context: slope = rate (per one unit of the input), y-intercept = starting value (input = 0).",
+   "Watch the units: \"per 1,000 feet\" means divide the rate by 1,000 for a per-foot slope.",
+   "Desmos: put points in a table and type y₁ ~ mx₁ + b to get m and b instantly."
+  ],
+  "rules": [
+   {
+    "rule": "Slope from two points.",
+    "example": "(2, 5) and (6, 17): m = 12/4 = 3"
+   },
+   {
+    "rule": "Parallel lines: same slope. Perpendicular: negative reciprocal.",
+    "example": "m = 2/3 → perpendicular m = −3/2"
+   },
+   {
+    "rule": "f(a) means plug in x = a.",
+    "example": "f(x) = 4x − 1 → f(3) = 11"
+   }
+  ],
+  "commonTraps": [
+   "Computing run/rise instead of rise/run.",
+   "Using a table's change in f(x) as the slope when x goes up by 2 or more per row.",
+   "Mixing up the slope (rate) and the intercept (starting amount) in interpretation questions.",
+   "Solving f(x) = a when the question asks for f(a)."
+  ],
+  "workedExample": {
+   "prompt": "For the linear function f, f(2) = 11 and f(6) = 23. What is the value of f(10)?",
+   "choices": [
+    "27",
+    "31",
+    "35",
+    "39"
+   ],
+   "answer": "35",
+   "walkthrough": "Slope = (23 − 11)/(6 − 2) = 12/4 = 3. From x = 6 to x = 10 is 4 more units, so f(10) = 23 + 3·4 = 35. (Or b = 11 − 3·2 = 5, f(10) = 3·10 + 5 = 35.)"
+  }
+ },
+ {
+  "skill": "systems_linear",
+  "title": "Systems of Linear Equations",
+  "whatItTests": "Solving two linear equations together (substitution, elimination, or graphing), modeling word problems with two unknowns, and knowing when a system has one, zero, or infinitely many solutions — often with an unknown constant.",
+  "howToSolve": [
+   "Fastest on test day: graph both equations in Desmos and click the intersection.",
+   "If one variable is already isolated, substitute. Otherwise, eliminate: scale so one variable cancels when you add/subtract.",
+   "If the question asks for x + y or x − y, try adding or subtracting the equations directly.",
+   "For word problems, write one \"count\" equation and one \"value\" equation.",
+   "For \"no solution / infinitely many,\" compare the ratios of coefficients."
+  ],
+  "rules": [
+   {
+    "rule": "One solution: different slopes.",
+    "example": "y = 2x + 1 and y = −x + 4 → (1, 3)"
+   },
+   {
+    "rule": "No solution: proportional x and y coefficients, constants NOT in the same ratio (parallel).",
+    "example": "2x + 3y = 5 and 4x + 6y = 7"
+   },
+   {
+    "rule": "Infinitely many: the whole equation is a multiple (same line).",
+    "example": "2x + 3y = 5 and 4x + 6y = 10"
+   },
+   {
+    "rule": "Shortcut for x + y.",
+    "example": "3x + 5y = 41, 5x + 3y = 39 → add: 8x + 8y = 80 → x + y = 10"
+   }
+  ],
+  "commonTraps": [
+   "Reporting y when the question asked for x (or vice versa).",
+   "Attaching prices to the wrong variables in a word problem.",
+   "For \"no solution,\" making the constants match too (that gives infinitely many).",
+   "Mixture problems: forgetting to convert percents to decimals."
+  ],
+  "workedExample": {
+   "prompt": "3x − 2y = 7\nkx − 4y = 10\nIn the given system, k is a constant. For what value of k does the system have no solution?",
+   "choices": [
+    "−6",
+    "3",
+    "6",
+    "12"
+   ],
+   "answer": "6",
+   "walkthrough": "The y-coefficients are −2 and −4, a ratio of 2. For parallel lines the x-coefficients need the same ratio: k = 2·3 = 6. Check the constants: 2·7 = 14 ≠ 10, so the lines are parallel and distinct → no solution. Trap: −6 comes from dropping a sign."
+  }
+ },
+ {
+  "skill": "linear_inequalities",
+  "title": "Linear Inequalities",
+  "whatItTests": "Solving inequalities (including compound ones), translating phrases like \"at least\" and \"at most,\" finding the greatest or least whole-number value in context, and identifying points in the solution region of a system.",
+  "howToSolve": [
+   "Solve like an equation — but FLIP the sign whenever you multiply or divide by a negative.",
+   "Translate words: \"at least\" → ≥, \"at most / no more than\" → ≤, \"more than\" → >, \"fewer than\" → <.",
+   "For counts (people, boxes), round DOWN for a maximum and UP for a minimum.",
+   "For systems, test each answer point in every inequality — or shade them in Desmos."
+  ],
+  "rules": [
+   {
+    "rule": "Dividing by a negative flips the inequality.",
+    "example": "−3x > 12 → x < −4"
+   },
+   {
+    "rule": "Compound inequalities: do each step to all three parts.",
+    "example": "−1 ≤ 2x + 3 < 9 → −2 ≤ x < 3"
+   },
+   {
+    "rule": "Absolute value: |x − c| ≤ d means c − d ≤ x ≤ c + d.",
+    "example": "|x − 5| ≤ 2 → 3 ≤ x ≤ 7"
+   }
+  ],
+  "commonTraps": [
+   "Not flipping the sign after dividing by a negative.",
+   "Rounding up when the context needs a maximum (\"at most\").",
+   "Checking only one of two constraints in a word problem.",
+   "Including an endpoint when the sign is strict (< or >)."
+  ],
+  "workedExample": {
+   "prompt": "Which of the following describes all solutions to −3x + 7 ≥ 22?",
+   "choices": [
+    "x ≥ −5",
+    "x ≤ −5",
+    "x ≥ 5",
+    "x ≤ 5"
+   ],
+   "answer": "x ≤ −5",
+   "walkthrough": "Subtract 7: −3x ≥ 15. Divide by −3 and flip: x ≤ −5. Quick check: x = −6 gives 18 + 7 = 25 ≥ 22 ✔. The trap x ≥ −5 forgets to flip."
+  }
+ },
+ {
+  "skill": "equivalent_expressions",
+  "title": "Equivalent Expressions",
+  "whatItTests": "Rewriting expressions: combining polynomials, distributing and factoring, exponent and radical rules, rational expressions, rearranging formulas, and finding unknown constants that make two expressions equal for all x.",
+  "howToSolve": [
+   "Expand or simplify carefully, distributing negatives to every term.",
+   "For \"equivalent for all x\" with unknown constants, expand and match coefficients term by term.",
+   "For exponents, convert to the same base and use the rules.",
+   "Fast check: plug a simple number (like x = 2) into the original and each choice — or graph both in Desmos and see which overlaps."
+  ],
+  "rules": [
+   {
+    "rule": "Multiply powers: add exponents. Divide: subtract. Power of a power: multiply.",
+    "example": "x³·x⁴ = x⁷, x⁹/x² = x⁷, (x²)³ = x⁶"
+   },
+   {
+    "rule": "Fractional exponents: x^(m/n) = ⁿ√(xᵐ).",
+    "example": "x^(2/3) = ∛(x²)"
+   },
+   {
+    "rule": "Difference of squares.",
+    "example": "9x² − 25 = (3x − 5)(3x + 5)"
+   },
+   {
+    "rule": "Perfect square / completing the square.",
+    "example": "x² − 10x + 31 = (x − 5)² + 6"
+   },
+   {
+    "rule": "Remainder Theorem: p(x) ÷ (x − a) leaves remainder p(a).",
+    "example": "p(x) = x² + 3x + 1 ÷ (x − 2) → remainder 11"
+   }
+  ],
+  "commonTraps": [
+   "Subtracting a polynomial but only negating its first term.",
+   "Skipping the middle term when squaring a binomial: (x + 3)² ≠ x² + 9.",
+   "Adding fractions straight across: 1/a + 1/b ≠ 2/(a + b).",
+   "Multiplying exponents when you should add them."
+  ],
+  "workedExample": {
+   "prompt": "(3x − 4)(x + 5) = 3x² + bx − 20\nThe equation is true for all values of x, where b is a constant. What is the value of b?",
+   "answer": "11",
+   "walkthrough": "Expand: 3x·x + 3x·5 − 4·x − 4·5 = 3x² + 15x − 4x − 20 = 3x² + 11x − 20. Match the x-terms: b = 11. Trap: 15 forgets the inner product −4x."
+  }
+ },
+ {
+  "skill": "nonlinear_equations",
+  "title": "Nonlinear Equations & Systems",
+  "whatItTests": "Solving quadratic, radical, rational, absolute value, and exponential equations; counting solutions with the discriminant; and solving a line–parabola system. Hard versions hide a constant you must find.",
+  "howToSolve": [
+   "Get everything to one side (= 0). Try factoring first; if it doesn't factor nicely, use the quadratic formula.",
+   "Count solutions with the discriminant b² − 4ac (or graph and count intersections in Desmos).",
+   "For \"sum/product of solutions,\" use −b/a and c/a — no need to solve.",
+   "Radical equations: isolate the root, square, then CHECK for extraneous answers.",
+   "Exponential equations: rewrite with a common base, then set exponents equal."
+  ],
+  "rules": [
+   {
+    "rule": "Quadratic formula.",
+    "example": "x = (−b ± √(b² − 4ac)) / (2a)"
+   },
+   {
+    "rule": "Discriminant > 0: two real; = 0: one; < 0: none.",
+    "example": "x² + 4x + 4: 16 − 16 = 0 → one solution"
+   },
+   {
+    "rule": "Sum of roots −b/a, product c/a.",
+    "example": "2x² − 7x + 3 = 0 → sum 7/2, product 3/2"
+   },
+   {
+    "rule": "Same base → equal exponents.",
+    "example": "4^(x+1) = 8^x → 2^(2x+2) = 2^(3x) → x = 2"
+   }
+  ],
+  "commonTraps": [
+   "Keeping an extraneous root after squaring both sides.",
+   "Forgetting the ± when taking a square root.",
+   "Dividing both sides by x and losing the solution x = 0.",
+   "Sign errors in −b and in 4ac."
+  ],
+  "workedExample": {
+   "prompt": "y = x² − 4x + 1\ny = 2x − 8\nHow many solutions does the system have?",
+   "choices": [
+    "Zero",
+    "Exactly one",
+    "Exactly two",
+    "Infinitely many"
+   ],
+   "answer": "Exactly one",
+   "walkthrough": "Set equal: x² − 4x + 1 = 2x − 8 → x² − 6x + 9 = 0 → (x − 3)² = 0. Only x = 3 works (y = −2), so the line is tangent to the parabola. Discriminant check: 36 − 36 = 0. Desmos shows the line touching the parabola once."
+  }
+ },
+ {
+  "skill": "nonlinear_functions",
+  "title": "Nonlinear Functions (Quadratic & Exponential)",
+  "whatItTests": "Reading and using quadratic functions (vertex, zeros, max/min, transformations) and exponential models (growth/decay factors, percent change, rewriting the time unit), plus polynomial factors.",
+  "howToSolve": [
+   "Match the form to the question: vertex form a(x − h)² + k shows the vertex; factored form a(x − p)(x − q) shows the zeros; standard form shows the y-intercept c.",
+   "Vertex x-coordinate = −b/(2a), or halfway between the zeros.",
+   "Exponential a·bᵗ: a = start, b = factor. b = 1 + r (growth) or 1 − r (decay).",
+   "\"Doubles every 3 years\" → a(2)^(t/3). Monthly vs yearly: there are 12t months in t years.",
+   "Desmos: graph the function and click the vertex/intercepts."
+  ],
+  "rules": [
+   {
+    "rule": "Growth/decay factor ↔ percent.",
+    "example": "0.92 → 8% decrease; 1.15 → 15% increase"
+   },
+   {
+    "rule": "Shifts: f(x − h) moves right h; f(x) + k moves up k.",
+    "example": "f(x + 2) − 3 moves left 2, down 3"
+   },
+   {
+    "rule": "Factor theorem: p(a) = 0 ⇔ (x − a) is a factor.",
+    "example": "p(4) = 0 → x − 4 is a factor"
+   }
+  ],
+  "commonTraps": [
+   "Reading the vertex sign wrong: (x + 3)² has h = −3.",
+   "Reading 0.85 as \"85% decrease\" (it's a 15% decrease).",
+   "Putting the period in the wrong place: (t/3), not 3t, for \"every 3 years.\"",
+   "f(x + c) moves the graph LEFT, not right."
+  ],
+  "workedExample": {
+   "prompt": "f(x) = −(x − 4)² + 9\nThe graph of y = f(x) crosses the x-axis at two points. What is the sum of their x-coordinates?",
+   "answer": "8",
+   "walkthrough": "Set f(x) = 0: (x − 4)² = 9 → x − 4 = ±3 → x = 1 or x = 7. Sum = 8. Shortcut: the zeros are symmetric around the vertex x = 4, so they add to 2·4 = 8."
+  }
+ },
+ {
+  "skill": "ratios_rates_units",
+  "title": "Ratios, Rates, Proportions & Units",
+  "whatItTests": "Unit rates, proportions, ratio parts, map scales, density, combined work rates, and multi-step unit conversions (including square and cubic units).",
+  "howToSolve": [
+   "Write every quantity WITH units and set up conversion factors as fractions so units cancel.",
+   "For ratios a : b with a total T, each \"part\" is T/(a + b).",
+   "For proportions, set equal fractions with matching units in the same positions.",
+   "Combined rates: ADD rates (jobs per hour), never times. Time together = 1 ÷ (1/t₁ + 1/t₂).",
+   "Sanity-check size: converting to a smaller unit gives a bigger number."
+  ],
+  "rules": [
+   {
+    "rule": "Unit chain.",
+    "example": "30 mi/h × 5,280 ft/mi ÷ 3,600 s/h = 44 ft/s"
+   },
+   {
+    "rule": "Square units use the square of the factor; cubic use the cube.",
+    "example": "1 yd² = 9 ft², 1 yd³ = 27 ft³, 1 ft³ = 1,728 in³"
+   },
+   {
+    "rule": "Density = mass/volume.",
+    "example": "2.5 g/cm³ × 40 cm³ = 100 g"
+   },
+   {
+    "rule": "Inverse variation: workers × time = constant.",
+    "example": "6 workers × 10 days = 60 → 4 workers take 15 days"
+   }
+  ],
+  "commonTraps": [
+   "Converting minutes to hours by multiplying by 60 instead of dividing.",
+   "Using 3 instead of 9 for square feet → square yards.",
+   "Dividing by one part of a ratio instead of the total number of parts.",
+   "Averaging two work times instead of adding rates."
+  ],
+  "workedExample": {
+   "prompt": "A pump moves water at 90 gallons per minute. At this rate, about how many liters does it move per hour? (1 gallon ≈ 3.8 liters)",
+   "choices": [
+    "342",
+    "1,421",
+    "20,520",
+    "1,231,200"
+   ],
+   "answer": "20,520",
+   "walkthrough": "90 gal/min × 3.8 L/gal = 342 L/min. × 60 min/h = 20,520 L/h. Trap 342 stops at per minute; 1,231,200 multiplies by 3,600 (seconds) by mistake."
+  }
+ },
+ {
+  "skill": "percentages",
+  "title": "Percentages",
+  "whatItTests": "Percent of a number, percent change, reversing a percent change to find the original, successive changes, percent of a percent, and mixtures.",
+  "howToSolve": [
+   "Convert to a multiplier: +p% → (1 + p/100), −p% → (1 − p/100).",
+   "Successive changes multiply: price × 1.2 × 0.9.",
+   "To undo a change, DIVIDE by the multiplier — never subtract the same percent of the new value.",
+   "Percent change = (new − old)/old × 100.",
+   "When stuck, imagine the original is 100."
+  ],
+  "rules": [
+   {
+    "rule": "Percent change uses the ORIGINAL as the base.",
+    "example": "40 → 50 is a 25% increase; 50 → 40 is a 20% decrease"
+   },
+   {
+    "rule": "Reverse a change by dividing.",
+    "example": "After a 25% increase it costs $75 → original = 75/1.25 = $60"
+   },
+   {
+    "rule": "Percent of a percent multiplies.",
+    "example": "40% of 30% = 0.4 × 0.3 = 12%"
+   }
+  ],
+  "commonTraps": [
+   "Adding successive percents: +20% then −20% is NOT 0% (it's −4%).",
+   "Subtracting p% of the new price to find the original.",
+   "Dividing by the new value when computing percent change.",
+   "Reporting the discount amount instead of the sale price."
+  ],
+  "workedExample": {
+   "prompt": "A price increases by 25% and then decreases by 20%. What is the overall effect on the price?",
+   "choices": [
+    "A 5% increase",
+    "No change",
+    "A 5% decrease",
+    "A 45% increase"
+   ],
+   "answer": "No change",
+   "walkthrough": "Multiply the factors: 1.25 × 0.80 = 1.00. The final price equals the original. Trap: 25 − 20 = 5% assumes both percents use the same base. Try it with $100: $125, then 20% off $125 is $100."
+  }
+ },
+ {
+  "skill": "one_var_data",
+  "title": "One-Variable Data: Center & Spread",
+  "whatItTests": "Mean, median, mode, range, IQR, and standard deviation from lists, frequency tables, and summaries; weighted means; and how adding, removing, or changing values (especially outliers) affects each measure.",
+  "howToSolve": [
+   "Mean = total ÷ count. Many problems are really about the TOTAL: total = mean × count.",
+   "Median: sort first; for frequency tables, count to the middle position ((n + 1)/2).",
+   "Outliers pull the mean a lot but barely move the median.",
+   "Standard deviation = typical distance from the mean — compare spread by eye, no formula needed.",
+   "Desmos: mean([…]), median([…]), stdevp([…]) compute instantly."
+  ],
+  "rules": [
+   {
+    "rule": "Missing value for a target mean.",
+    "example": "Need mean 80 over 5 tests: total 400; scores so far 310 → need 90"
+   },
+   {
+    "rule": "Weighted mean.",
+    "example": "10 students avg 70, 30 students avg 90 → (700 + 2,700)/40 = 85"
+   },
+   {
+    "rule": "Transformations: ×c scales mean, SD, range; +d shifts only the mean/median.",
+    "example": "SD 4 → values ×3 then +5 → SD 12"
+   },
+   {
+    "rule": "IQR = Q3 − Q1; range = max − min.",
+    "example": "Q1 = 12, Q3 = 30 → IQR = 18"
+   }
+  ],
+  "commonTraps": [
+   "Finding the median of an unsorted list.",
+   "Averaging two group means without weighting by group size.",
+   "Taking the median of the frequency column instead of the data.",
+   "Thinking adding a constant changes the standard deviation."
+  ],
+  "workedExample": {
+   "prompt": "A data set is 4, 7, 7, 9, 13, 41. If the value 41 is removed, which statement is true?",
+   "choices": [
+    "The mean and median both increase.",
+    "The mean decreases by 5.5 and the median decreases by 1.",
+    "The mean decreases and the median stays the same.",
+    "The mean stays the same and the median decreases."
+   ],
+   "answer": "The mean decreases by 5.5 and the median decreases by 1.",
+   "walkthrough": "Before: sum 81, mean 13.5; median (7 + 9)/2 = 8. After: sum 40, mean 8; median of 4, 7, 7, 9, 13 is 7. The mean drops 5.5, the median only 1 — outliers affect the mean much more than the median."
+  }
+ },
+ {
+  "skill": "two_var_data",
+  "title": "Two-Variable Data: Models & Scatterplots",
+  "whatItTests": "Using lines (and exponential curves) of best fit to make predictions, interpreting slope and intercept in context, residuals, describing associations, and comparing linear vs exponential patterns.",
+  "howToSolve": [
+   "Prediction: plug x into the model. Reverse prediction: set the model equal to y and solve.",
+   "Slope = predicted change in y for each 1-unit increase in x (with units!). Intercept = predicted y when x = 0.",
+   "Residual = actual − predicted (positive means the point is above the line).",
+   "Constant differences → linear; constant ratios → exponential.",
+   "Desmos: enter the table, then y₁ ~ mx₁ + b (or y₁ ~ a·b^x₁) for the regression."
+  ],
+  "rules": [
+   {
+    "rule": "Residual.",
+    "example": "Model predicts 55, actual is 61 → residual = +6"
+   },
+   {
+    "rule": "Exponential model a·b^x: percent change = (b − 1) × 100.",
+    "example": "y = 300(1.08)^x → 8% increase per unit of x"
+   }
+  ],
+  "commonTraps": [
+   "Saying the slope tells you an actual value (it is a predicted change).",
+   "Computing predicted − actual for the residual.",
+   "Confusing correlation with causation.",
+   "Trusting predictions far outside the data range."
+  ],
+  "workedExample": {
+   "prompt": "The line of best fit for hours studied, x, and test score, y, is y = 2.5x + 40. A student who studied 6 hours scored 61. What is the residual for this student?",
+   "answer": "6",
+   "walkthrough": "Predicted score: 2.5(6) + 40 = 55. Residual = actual − predicted = 61 − 55 = 6. The point lies 6 points above the line."
+  }
+ },
+ {
+  "skill": "probability",
+  "title": "Probability & Two-Way Tables",
+  "whatItTests": "Simple probability, complements, two-way tables (especially conditional probability \"given that…\"), independent and dependent events, expected counts, and geometric probability.",
+  "howToSolve": [
+   "Probability = favorable ÷ total — the key is choosing the right total.",
+   "\"Given that…\" or \"of those who…\" shrinks the total to one row or column.",
+   "Independent events: multiply. Without replacement: the second fraction loses one from top and bottom.",
+   "P(A or B) = P(A) + P(B) − P(both).",
+   "For percent setups, imagine 1,000 people and fill in a table."
+  ],
+  "rules": [
+   {
+    "rule": "Conditional probability.",
+    "example": "P(junior | art) = (juniors in art)/(all in art)"
+   },
+   {
+    "rule": "Complement.",
+    "example": "P(not rain) = 1 − 0.35 = 0.65"
+   },
+   {
+    "rule": "Expected count = probability × trials.",
+    "example": "P = 0.2, 150 trials → 30 expected"
+   }
+  ],
+  "commonTraps": [
+   "Using the grand total when the question says \"given that.\"",
+   "Reversing the condition: P(A | B) ≠ P(B | A).",
+   "Using the same fraction twice for draws without replacement.",
+   "Adding row and column totals for \"or\" without subtracting the overlap."
+  ],
+  "workedExample": {
+   "passage": "A survey of 200 students: 60 juniors chose art, 40 juniors chose music, 30 seniors chose art, and 70 seniors chose music.",
+   "prompt": "If a student who chose art is selected at random, what is the probability that the student is a junior?",
+   "choices": [
+    "3/10",
+    "3/5",
+    "2/3",
+    "9/20"
+   ],
+   "answer": "2/3",
+   "walkthrough": "\"Chose art\" is the condition, so the total is everyone in art: 60 + 30 = 90. Of those, 60 are juniors: 60/90 = 2/3. Trap 3/10 uses all 200 students; 3/5 uses the 100 juniors (that's P(art | junior))."
+  }
+ },
+ {
+  "skill": "sample_stats_moe",
+  "title": "Sampling, Estimates & Margin of Error",
+  "whatItTests": "Using random samples to estimate population values, interpreting margins of error, how sample size affects precision, recognizing bias, and how far results can be generalized.",
+  "howToSolve": [
+   "Estimate a count: sample proportion × population size.",
+   "A margin of error gives a plausible interval: estimate ± margin.",
+   "Bigger random samples → smaller margin of error (more precise), not \"exact.\"",
+   "Results generalize only to the population that was randomly sampled.",
+   "Bias comes from HOW the sample was chosen; a bigger biased sample is still biased."
+  ],
+  "rules": [
+   {
+    "rule": "Plausible interval.",
+    "example": "46% ± 4% → between 42% and 50%"
+   },
+   {
+    "rule": "Overlapping intervals → no convincing evidence of a difference.",
+    "example": "52 ± 3 and 55 ± 4 overlap (49–55 vs 51–59)"
+   },
+   {
+    "rule": "Interval from endpoints.",
+    "example": "18 to 26 → estimate 22, margin 4"
+   }
+  ],
+  "commonTraps": [
+   "Reading a confidence interval as \"95% of individuals fall in this range.\"",
+   "Generalizing from a subgroup (e.g., gym members) to everyone.",
+   "Adding the margin in only one direction.",
+   "Thinking a larger sample removes bias from a non-random method."
+  ],
+  "workedExample": {
+   "prompt": "A random sample of 500 voters found that 46% support a proposal, with a margin of error of 4 percentage points. Which conclusion is best supported?",
+   "choices": [
+    "Exactly 46% of all voters support the proposal.",
+    "It is plausible that between 42% and 50% of all voters support it.",
+    "A majority of voters definitely oppose the proposal.",
+    "46% of voters in every town support it."
+   ],
+   "answer": "It is plausible that between 42% and 50% of all voters support it.",
+   "walkthrough": "46% ± 4% gives 42% to 50%. That is a range of plausible values for the whole population. \"Exactly\" is too strong, and we can't say a majority opposes it because values up to 50% are plausible."
+  }
+ },
+ {
+  "skill": "evaluating_claims",
+  "title": "Evaluating Statistical Claims",
+  "whatItTests": "Deciding what a study can conclude: cause-and-effect vs association, and which population the results apply to — based on random sampling and random assignment.",
+  "howToSolve": [
+   "Ask: Was there RANDOM ASSIGNMENT to treatments? Yes → cause and effect is OK. No → association only.",
+   "Ask: Was it a RANDOM SAMPLE of a population? Yes → generalize to that population. No (volunteers) → only to people like the participants.",
+   "Eliminate answers that use words too strong for the design (\"proves,\" \"all people,\" \"exactly\").",
+   "Watch for extrapolation beyond the data and biased sampling locations."
+  ],
+  "rules": [
+   {
+    "rule": "Random sample + random assignment.",
+    "example": "Causal conclusion for the whole sampled population"
+   },
+   {
+    "rule": "Volunteers + random assignment.",
+    "example": "Causal, but only for people like the volunteers"
+   },
+   {
+    "rule": "Random sample, no assignment (observational).",
+    "example": "Association in the population, no causation"
+   },
+   {
+    "rule": "Neither.",
+    "example": "No causal claim and no generalization"
+   }
+  ],
+  "commonTraps": [
+   "Treating a correlation from a survey as proof of cause.",
+   "Generalizing volunteer results to an entire population.",
+   "Believing a larger biased sample fixes bias."
+  ],
+  "workedExample": {
+   "prompt": "Researchers recruited 120 volunteers and randomly assigned half to a daily stretching routine and half to no routine. The stretching group reported significantly less back pain. Which conclusion is most appropriate?",
+   "choices": [
+    "Stretching reduces back pain for all adults.",
+    "Stretching reduces back pain for people similar to the volunteers.",
+    "Stretching is associated with less back pain, but cause cannot be determined.",
+    "No conclusion can be drawn."
+   ],
+   "answer": "Stretching reduces back pain for people similar to the volunteers.",
+   "walkthrough": "Random assignment → a cause-and-effect conclusion is allowed. But the participants were volunteers, not a random sample, so the result applies only to people like them, not to all adults."
+  }
+ },
+ {
+  "skill": "area_volume",
+  "title": "Area & Volume",
+  "whatItTests": "Areas of rectangles, triangles, trapezoids, and circles; volumes and surface areas of prisms, cylinders, cones, and spheres; composite shapes; and how scaling dimensions changes area and volume.",
+  "howToSolve": [
+   "Write the formula first, then plug in. The SAT reference sheet has the formulas — know where to find them.",
+   "Circle the radius vs diameter. Most cylinder/sphere traps are a diameter used as a radius.",
+   "Composite shapes: add the pieces or subtract the hole.",
+   "Scaling by k: lengths × k, areas × k², volumes × k³.",
+   "Displacement: the rise in water level = object volume ÷ base area of the container."
+  ],
+  "rules": [
+   {
+    "rule": "Cylinder V = πr²h; cone V = (1/3)πr²h; sphere V = (4/3)πr³.",
+    "example": "r = 3, h = 4 cylinder: 36π"
+   },
+   {
+    "rule": "Trapezoid A = (1/2)(b₁ + b₂)h.",
+    "example": "bases 6 and 10, h = 5: A = 40"
+   },
+   {
+    "rule": "Equilateral triangle A = (√3/4)s².",
+    "example": "s = 6: A = 9√3"
+   },
+   {
+    "rule": "Similar solids: area ratio = k², volume ratio = k³.",
+    "example": "side ratio 2:3 → volume ratio 8:27"
+   }
+  ],
+  "commonTraps": [
+   "Using the diameter as the radius.",
+   "Forgetting the 1/2 in triangle and trapezoid area or the 1/3 for cones.",
+   "Scaling volume by k instead of k³.",
+   "Mixing units (inches vs feet) in one formula."
+  ],
+  "workedExample": {
+   "prompt": "A cylinder has a diameter of 10 inches and a height of 6 inches. What is its volume, in cubic inches?",
+   "choices": [
+    "60π",
+    "150π",
+    "300π",
+    "600π"
+   ],
+   "answer": "150π",
+   "walkthrough": "r = 10/2 = 5. V = πr²h = π(25)(6) = 150π. Trap 600π uses the diameter as the radius (π·10²·6); 60π is the side surface area 2πrh; 300π doubles the volume."
+  }
+ },
+ {
+  "skill": "lines_angles_triangles",
+  "title": "Lines, Angles & Triangles",
+  "whatItTests": "Angle relationships (vertical, supplementary, parallel lines with a transversal), triangle angle sums and exterior angles, isosceles triangles, similar triangles, polygon angles, and the triangle inequality.",
+  "howToSolve": [
+   "Label every angle you know; use straight lines (180°) and triangles (180°) to fill in the rest.",
+   "Parallel lines: alternate interior and corresponding angles are equal; same-side interior angles add to 180°.",
+   "Similar triangles: match corresponding vertices, then set up ratios of matching sides.",
+   "For algebra angles, decide \"equal\" or \"add to 180/90\" first, then solve."
+  ],
+  "rules": [
+   {
+    "rule": "Exterior angle = sum of the two remote interior angles.",
+    "example": "Interior 40° and 65° → exterior 105°"
+   },
+   {
+    "rule": "Polygon interior sum = (n − 2)·180°.",
+    "example": "Hexagon: 720°, each 120° if regular"
+   },
+   {
+    "rule": "Similar triangles: side ratio k, area ratio k².",
+    "example": "k = 3 → area 9 times as large"
+   },
+   {
+    "rule": "Triangle inequality: |a − b| < c < a + b.",
+    "example": "sides 5 and 9 → 4 < c < 14"
+   }
+  ],
+  "commonTraps": [
+   "Assuming angles are equal when they are actually supplementary.",
+   "In DE ∥ BC problems, comparing AD to DB instead of AD to the whole side AB.",
+   "In isosceles triangles, mixing up the vertex angle and the base angles."
+  ],
+  "workedExample": {
+   "prompt": "In triangle ABC, D is on AB and E is on AC with DE parallel to BC. If AD = 6, DB = 4, and DE = 9, what is the length of BC?",
+   "answer": "15",
+   "walkthrough": "Triangle ADE ~ triangle ABC. AB = 6 + 4 = 10, so the ratio is AD/AB = 6/10. Then DE/BC = 6/10 → 9/BC = 3/5 → BC = 15. Trap: using 6/4 gives 6."
+  }
+ },
+ {
+  "skill": "right_triangles_trig",
+  "title": "Right Triangles & Trigonometry",
+  "whatItTests": "The Pythagorean theorem, special right triangles (45-45-90 and 30-60-90), SOH-CAH-TOA, the sine–cosine complement relationship, similar right triangles, radians, and unit-circle values.",
+  "howToSolve": [
+   "Label sides from the angle you care about: opposite, adjacent, hypotenuse (the hypotenuse is always across from the right angle).",
+   "Look for Pythagorean triples (3-4-5, 5-12-13, 8-15-17, 7-24-25) and their multiples — they save time.",
+   "Given one trig ratio, sketch the triangle with those side lengths and read off any other ratio.",
+   "sin(x°) = cos(90° − x°): if sin A = cos B, then A + B = 90.",
+   "Radians: multiply degrees by π/180. Desmos can evaluate trig (check degree/radian mode)."
+  ],
+  "rules": [
+   {
+    "rule": "SOH-CAH-TOA.",
+    "example": "sin = opp/hyp, cos = adj/hyp, tan = opp/adj"
+   },
+   {
+    "rule": "45-45-90 sides: x, x, x√2.",
+    "example": "leg 7 → hypotenuse 7√2"
+   },
+   {
+    "rule": "30-60-90 sides: x, x√3, 2x.",
+    "example": "short leg 5 → long leg 5√3, hypotenuse 10"
+   },
+   {
+    "rule": "Complements.",
+    "example": "sin 25° = cos 65°"
+   },
+   {
+    "rule": "Degrees ↔ radians.",
+    "example": "150° = 5π/6"
+   }
+  ],
+  "commonTraps": [
+   "Using the sides for the wrong acute angle.",
+   "Putting √3 on the short leg of a 30-60-90 triangle.",
+   "Setting the angles equal in sin A = cos B problems (they add to 90).",
+   "Forgetting to scale a triple up to the given side length."
+  ],
+  "workedExample": {
+   "prompt": "In right triangle ABC, angle C is the right angle, cos(A) = 8/17, and AB = 51. What is the length of BC?",
+   "choices": [
+    "24",
+    "45",
+    "48",
+    "51"
+   ],
+   "answer": "45",
+   "walkthrough": "cos A = adjacent/hypotenuse = AC/AB = 8/17, an 8-15-17 triangle. AB = 51 = 3·17, so scale by 3: AC = 24 and BC (opposite A) = 3·15 = 45. Trap 24 is the adjacent side AC."
+  }
+ },
+ {
+  "skill": "circles",
+  "title": "Circles",
+  "whatItTests": "Circumference and area, arc length and sector area (degrees and radians), inscribed and central angles, tangents and chords, and circle equations — including completing the square.",
+  "howToSolve": [
+   "Always find r first.",
+   "Arcs and sectors are fractions of the whole: (angle/360°) or (angle/2π) of the circumference or area.",
+   "Equation (x − h)² + (y − k)² = r²: center (h, k), radius √(right side).",
+   "If the equation is expanded, complete the square for x and for y.",
+   "A tangent is perpendicular to the radius — that creates a right triangle."
+  ],
+  "rules": [
+   {
+    "rule": "Arc length = (θ/360)·2πr; in radians s = rθ.",
+    "example": "r = 6, θ = 60° → 2π"
+   },
+   {
+    "rule": "Sector area = (θ/360)·πr².",
+    "example": "r = 6, θ = 60° → 6π"
+   },
+   {
+    "rule": "Inscribed angle = half the central angle on the same arc.",
+    "example": "central 100° → inscribed 50°"
+   },
+   {
+    "rule": "Complete the square.",
+    "example": "x² + 8x → (x + 4)² − 16"
+   }
+  ],
+  "commonTraps": [
+   "Answering r² when asked for the radius.",
+   "Flipping the signs of the center: (x + 2)² means h = −2.",
+   "Using the diameter in place of the radius.",
+   "Forgetting to add the completing-the-square constants to BOTH sides."
+  ],
+  "workedExample": {
+   "prompt": "x² + y² − 6x + 10y − 15 = 0\nThe graph of the equation in the xy-plane is a circle. What is the radius of the circle?",
+   "answer": "7",
+   "walkthrough": "Group and complete the square: (x² − 6x + 9) + (y² + 10y + 25) = 15 + 9 + 25 = 49. So (x − 3)² + (y + 5)² = 49, center (3, −5), radius √49 = 7. Trap: answering 15 or √15 by reading the constant directly."
+  }
+ }
+]

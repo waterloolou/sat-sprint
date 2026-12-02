@@ -1,0 +1,528 @@
+[
+ {
+  "skill": "central_ideas",
+  "title": "Central Ideas & Details: Find the Point",
+  "whatItTests": "Whether you can state what a short passage is mainly about, or find a specific detail the text actually says. The right answer is the one that covers the whole passage without adding anything.",
+  "howToSolve": [
+   "Read the whole passage before looking at the choices. Pay extra attention to the last sentence and to words like \"but,\" \"however,\" and \"in fact\"—the author's real point often comes right after them.",
+   "Say the main idea in your own words in about ten words: who or what, plus what the passage says about it.",
+   "Eliminate choices that are true but only cover one sentence (too narrow) or that go beyond the topic (too broad).",
+   "Eliminate choices with extreme words (\"always,\" \"only,\" \"proved,\" \"all\") that the text doesn't back up.",
+   "For detail questions, find the line that answers the question and match it. If you can't point to the words, it's wrong."
+  ],
+  "commonTraps": [
+   "Too narrow: a true detail from one sentence pretending to be the main idea.",
+   "Too broad: a general statement about the whole field (\"Deserts contain more life than expected\") when the passage is about one example.",
+   "Half-right: the first half matches, then it adds a claim the text never makes.",
+   "Extreme language: \"proved,\" \"all,\" \"never,\" \"the only.\"",
+   "Reversal: the old view the author is arguing against, presented as the main idea."
+  ],
+  "workedExample": {
+   "passage": "For decades, biologists assumed that the bright colors of poison dart frogs evolved only to warn predators. But ecologist Inés Barragán noticed that some brightly colored populations are only mildly toxic, and that females in those populations prefer the most vividly colored males. Barragán concludes that the colors may serve two functions: warning predators and attracting mates.",
+   "prompt": "Which choice best states the main idea of the text?",
+   "choices": [
+    "Poison dart frogs are less toxic than biologists believed.",
+    "Barragán's research suggests the frogs' colors may help attract mates as well as warn predators.",
+    "Biologists no longer think frog colors warn predators.",
+    "Female poison dart frogs are brighter than males."
+   ],
+   "answer": "B",
+   "walkthrough": "The passage sets up an old belief (\"only to warn\"), then \"But\" introduces new evidence and a conclusion: the colors do two jobs. B states exactly that. A is too narrow (one detail, and only about some populations). C reverses the text—the warning function is kept. D is never stated."
+  }
+ },
+ {
+  "skill": "evidence_textual",
+  "title": "Command of Evidence (Textual): Support, Weaken, Illustrate",
+  "whatItTests": "Whether you can pick the finding or quotation that most directly supports, weakens, or illustrates a specific claim.",
+  "howToSolve": [
+   "Find the claim in the passage (often the last sentence: \"X hypothesized that...\" or \"X argues that...\").",
+   "Rewrite the claim as a prediction: \"If this is true, we should see ___.\"",
+   "For \"support,\" pick the choice that matches the prediction. For \"weaken,\" pick the one where the predicted result fails to happen.",
+   "For quotation questions, break the claim into parts (e.g., \"the speaker is lonely AND hopeful\") and pick the quote that shows every part.",
+   "Reject choices that are on topic but don't connect to the claim's specific cause and effect."
+  ],
+  "commonTraps": [
+   "On topic but irrelevant: a true-sounding finding about the same subject that doesn't test the claim.",
+   "Opposite: a choice that would weaken when you need support (or vice versa).",
+   "Half the claim: a quotation that shows one part of a two-part claim.",
+   "Wrong group: a finding about a different population than the one in the claim."
+  ],
+  "workedExample": {
+   "passage": "Researchers noticed that house finches near busy roads sing at higher pitches than finches in quiet woods. Because traffic noise is low-pitched, the researchers hypothesized that the finches raise their pitch so their songs are not drowned out by noise.",
+   "prompt": "Which finding, if true, would most directly support the researchers' hypothesis?",
+   "choices": [
+    "Finches near busy roads lower their pitch on holidays when traffic is light.",
+    "Finches near roads are smaller than woodland finches.",
+    "Woodland finches sing more often in the morning.",
+    "Traffic noise is louder in summer."
+   ],
+   "answer": "A",
+   "walkthrough": "Prediction: if noise causes the higher pitch, removing noise should lower it. A shows exactly that. B and C are about finches but don't test the noise explanation. D is about noise but says nothing about the birds' songs."
+  }
+ },
+ {
+  "skill": "evidence_quantitative",
+  "title": "Command of Evidence (Quantitative): Read the Table, Then the Claim",
+  "whatItTests": "Whether you can choose the data statement that is both accurate and relevant to a specific claim about a table or graph.",
+  "howToSolve": [
+   "Read the claim first, then the table title, column headers, and units.",
+   "Identify exactly what the claim compares: which group, which condition or year, and which direction (higher, lower, increase, decrease).",
+   "Check each choice against the table—cross out anything with a wrong number.",
+   "Of the accurate choices, keep only the one that addresses the claim's specific comparison.",
+   "Watch for \"both,\" \"every,\" or \"greatest increase\"—the answer must cover all of it."
+  ],
+  "commonTraps": [
+   "Accurate but irrelevant: a true number about the wrong group or the wrong comparison.",
+   "Highest value vs. largest change: the biggest final number is not necessarily the biggest increase.",
+   "Half the claim: data for one condition when the claim says \"under both conditions.\"",
+   "Swapped values: the right numbers attached to the wrong groups."
+  ],
+  "workedExample": {
+   "passage": "A researcher claims that, of four crops, barley showed the greatest increase in yield when fertilizer was added. Table: wheat 40→52, barley 31→58, oats 45→60, rye 50→63.",
+   "prompt": "Which choice most effectively uses data from the table to support the claim?",
+   "choices": [
+    "Rye had the highest yield with fertilizer, at 63.",
+    "Barley's yield rose from 31 to 58, an increase of 27, larger than any other crop's increase.",
+    "Oats' yield rose from 45 to 60.",
+    "Barley had the lowest yield without fertilizer."
+   ],
+   "answer": "B",
+   "walkthrough": "The claim is about the size of the increase. Barley +27 beats wheat +12, oats +15, and rye +13. A is the classic trap: highest final value, but rye rose only 13. C is true but about oats. D is true but a starting value doesn't show an increase."
+  }
+ },
+ {
+  "skill": "inferences",
+  "title": "Inferences: Finish the Logic",
+  "whatItTests": "Whether you can choose the conclusion that follows most logically from the information in the passage—nothing more, nothing less.",
+  "howToSolve": [
+   "Treat the passage like a mini-argument. Underline the evidence and note any \"if... then\" or cause-and-effect setup.",
+   "Before reading choices, predict what the blank must say for the last sentence to follow from the earlier ones.",
+   "Pick the choice that is the most direct, modest conclusion. Inference answers are usually cautious.",
+   "Eliminate choices that bring in new topics, go too far (\"all,\" \"always,\" \"proves\"), or contradict a detail.",
+   "Re-read the full passage with your choice in the blank. It should sound almost obvious."
+  ],
+  "commonTraps": [
+   "Outside knowledge: a choice that is true in real life but not supported by the passage.",
+   "Too extreme: \"never,\" \"only,\" \"proves,\" \"all.\"",
+   "Reversed cause and effect.",
+   "Off topic: something the passage mentions in passing but that isn't what the logic leads to."
+  ],
+  "workedExample": {
+   "passage": "The painter Rosalind Hart signed and dated nearly all of her canvases. A newly found landscape is signed but undated. Its style matches her 1920s work, and its canvas was manufactured only between 1924 and 1931. Therefore, the landscape was most likely painted ______",
+   "prompt": "Which choice most logically completes the text?",
+   "choices": [
+    "between 1924 and 1931.",
+    "before 1924.",
+    "after 1931.",
+    "by another artist."
+   ],
+   "answer": "A",
+   "walkthrough": "The canvas could only be used while it existed (1924–1931), and the style fits the 1920s. A follows directly. B is impossible, C ignores the style evidence, and D contradicts the signature with no support."
+  }
+ },
+ {
+  "skill": "words_in_context",
+  "title": "Words in Context: Predict, Then Match",
+  "whatItTests": "Whether you can choose the word that fits a sentence's logic precisely, or figure out what a word means in a specific context.",
+  "howToSolve": [
+   "Cover the choices. Read the whole passage and find the clue words that explain the blank (examples, contrasts like \"but\" or \"despite,\" or a definition after a colon).",
+   "Predict your own simple word for the blank (\"hard to find,\" \"doubtful\").",
+   "Pick the choice whose meaning matches your prediction—not the one that just sounds smart.",
+   "For \"most nearly mean\" questions, swap each choice into the sentence; the right one keeps the meaning.",
+   "If two choices seem close, check positive vs. negative tone and strength (mild vs. extreme)."
+  ],
+  "commonTraps": [
+   "A word that fits the topic but not the logic (e.g., \"abundant\" when the clue says people walked hours for water).",
+   "The opposite of what the context needs because you missed a contrast word.",
+   "A common meaning of a word that has a different meaning in this context (\"sound\" meaning \"noise\" vs. \"stable\").",
+   "A hard vocabulary word chosen because it sounds impressive."
+  ],
+  "workedExample": {
+   "passage": "The snow leopard is so ______ that some researchers have studied it for years without ever seeing one in the wild.",
+   "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "aggressive",
+    "elusive",
+    "abundant",
+    "familiar"
+   ],
+   "answer": "B",
+   "walkthrough": "Clue: researchers study it for years without seeing one. Prediction: \"hard to find.\" \"Elusive\" means exactly that. \"Abundant\" and \"familiar\" are the opposite, and \"aggressive\" doesn't explain why it's never seen."
+  }
+ },
+ {
+  "skill": "text_structure_purpose",
+  "title": "Text Structure & Purpose: What Is the Author Doing?",
+  "whatItTests": "Whether you can describe a passage's main purpose, its overall structure, or the job one sentence does within it.",
+  "howToSolve": [
+   "After reading, label each sentence with a verb: introduces, describes, challenges, gives an example, concludes.",
+   "For purpose questions, ask \"Why did the author write this?\" and pick the choice whose verb matches (describe, argue, explain, criticize).",
+   "For structure questions, match the sequence of your labels to the choice, step by step.",
+   "For function-of-a-sentence questions, look at what comes right before and after the sentence: is it a turn, an example, evidence, or a conclusion?",
+   "Reject choices with a verb that is too strong (argue, criticize) when the passage only describes."
+  ],
+  "commonTraps": [
+   "Wrong verb: \"argue\" or \"criticize\" for a passage that only describes.",
+   "Right parts, wrong order.",
+   "A choice that describes the content of one sentence instead of its function.",
+   "Claims about things the passage never does (compares two theories, proposes a solution)."
+  ],
+  "workedExample": {
+   "passage": "Historians have often portrayed medieval guilds as rigid groups that blocked innovation. Economic historian Lucia Brenner argues that this view is incomplete. Examining records from fourteenth-century Flanders, she found that guilds often shared new techniques and even paid for apprentices to travel to learn them.",
+   "prompt": "Which choice best describes the function of the second sentence in the overall structure of the text?",
+   "choices": [
+    "It introduces a challenge to the view presented in the first sentence.",
+    "It provides evidence for the view in the first sentence.",
+    "It summarizes the findings in the third sentence.",
+    "It explains why historians studied guilds."
+   ],
+   "answer": "A",
+   "walkthrough": "Labels: sentence 1 = common view; sentence 2 = Brenner challenges it; sentence 3 = her evidence. A matches. B is the opposite. C reverses the order (the findings come after). D isn't in the text."
+  }
+ },
+ {
+  "skill": "cross_text",
+  "title": "Cross-Text Connections: Two Authors, One Conversation",
+  "whatItTests": "Whether you can figure out how the author of one text would respond to the other, or what the two authors agree or disagree about.",
+  "howToSolve": [
+   "Summarize each text in one sentence: Text 1 claims ___; Text 2 claims ___.",
+   "Name the relationship: does Text 2 agree, disagree, add a condition, or offer evidence that complicates Text 1?",
+   "For \"how would the author of Text 2 respond,\" find the part of Text 2 that directly addresses Text 1's claim.",
+   "Pick the choice that is as strong as Text 2 is—no stronger. Most responses are qualified (\"would argue it is incomplete\"), not total rejection.",
+   "For \"both authors would agree,\" the answer must be supported by BOTH texts."
+  ],
+  "commonTraps": [
+   "Mixing up which author said what.",
+   "Too strong: \"would completely reject\" when Text 2 only adds a qualification.",
+   "Agreement traps: a statement only one author supports.",
+   "Answers about a detail that neither text connects to the other."
+  ],
+  "workedExample": {
+   "passage": "Text 1\nMany ecologists credit the 1995 return of wolves to Yellowstone with helping riverside trees recover, since wolves reduced the elk that ate young trees.\n\nText 2\nEcologist Thea Lindgren found that trees recovered mainly where beavers had also returned. Wolves mattered, she argues, but they were only part of the story.",
+   "prompt": "Based on the texts, how would Lindgren most likely respond to the ecologists' view in Text 1?",
+   "choices": [
+    "By arguing that the view overstates the role of wolves alone.",
+    "By claiming wolves had no effect on the trees.",
+    "By agreeing that wolves were the only cause.",
+    "By arguing that elk helped the trees recover."
+   ],
+   "answer": "A",
+   "walkthrough": "Lindgren says wolves \"mattered\" but were \"only part of the story,\" so she would call the wolf-only view incomplete. B is too extreme, C contradicts her, and D isn't supported by either text."
+  }
+ },
+ {
+  "skill": "rhetorical_synthesis",
+  "title": "Rhetorical Synthesis: Do Exactly What the Goal Says",
+  "whatItTests": "Whether you can pick the sentence that uses a student's notes to accomplish a specific goal, such as emphasizing a similarity or introducing a topic to a new audience.",
+  "howToSolve": [
+   "Skip the notes at first. Read the goal in the question and underline its key words (emphasize a difference, present the findings, introduce to an unfamiliar audience).",
+   "Turn the goal into a checklist. \"Emphasize a similarity between X and Y\" means: mentions both X and Y AND shows what they share.",
+   "Check each choice against the checklist only. Accuracy is a given—all choices use real notes.",
+   "For \"unfamiliar audience\" goals, pick the choice that explains who or what something is (e.g., \"Octavia Butler, an American science fiction writer...\").",
+   "Use the notes only to break a tie or check a detail."
+  ],
+  "commonTraps": [
+   "A choice with the most impressive or interesting fact that doesn't match the goal.",
+   "Half the goal: mentions both items but shows a difference when the goal asks for a similarity.",
+   "Audience mismatch: assumes the reader already knows the person or term.",
+   "Results vs. methods: describing how a study worked when the goal asks for what it found (or vice versa)."
+  ],
+  "workedExample": {
+   "passage": "Notes: The Great Pyramid was the tallest human-made structure for nearly 4,000 years. The Eiffel Tower held that title for 41 years. Both were criticized by some people of their time.",
+   "prompt": "The student wants to emphasize a similarity between the two structures. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "The Great Pyramid held the record for nearly 4,000 years, while the Eiffel Tower held it for 41.",
+    "Both the Great Pyramid and the Eiffel Tower were once the world's tallest human-made structures, and both drew criticism in their time.",
+    "The Eiffel Tower was criticized by some people.",
+    "The Great Pyramid is very old."
+   ],
+   "answer": "B",
+   "walkthrough": "Checklist: both structures + something shared. Only B names both and uses \"Both... and both.\" A is a difference, and C and D each mention just one structure."
+  }
+ },
+ {
+  "skill": "transitions",
+  "title": "Transitions: Name the Relationship First",
+  "whatItTests": "Whether you can choose the transition word or phrase that matches the logical relationship between two sentences.",
+  "howToSolve": [
+   "Cover the choices. Read the sentence before the blank and the sentence after it.",
+   "Name the relationship in plain words: opposite? result? another example? more of the same? next step in time?",
+   "Then find the choice in that category (see the list below).",
+   "If two choices are in the same category, they are probably both wrong—the SAT can't have two right answers.",
+   "Plug your answer back in and read both sentences together."
+  ],
+  "rules": [
+   {
+    "rule": "Contrast: however, by contrast, on the other hand, yet, conversely",
+    "example": "Most frogs lay eggs in water. However, some tropical species lay eggs on leaves."
+   },
+   {
+    "rule": "Concession (true despite a problem): nevertheless, even so, still, nonetheless",
+    "example": "The trail is steep and rocky. Even so, thousands of hikers climb it every summer."
+   },
+   {
+    "rule": "Cause and effect: therefore, as a result, consequently, thus, for this reason",
+    "example": "Cacti store water in their stems. As a result, they survive months without rain."
+   },
+   {
+    "rule": "Addition: moreover, furthermore, in addition, additionally, also",
+    "example": "Bamboo grows quickly. Moreover, it absorbs large amounts of carbon dioxide."
+   },
+   {
+    "rule": "Example: for example, for instance, to illustrate",
+    "example": "Many animals use tools. For instance, sea otters crack clams on rocks."
+   },
+   {
+    "rule": "Specification (zooming in on detail): specifically, in particular",
+    "example": "The law changed school funding. Specifically, it ties budgets to enrollment."
+   },
+   {
+    "rule": "Restatement: in other words, that is",
+    "example": "The species is endemic to the island. In other words, it lives nowhere else."
+   },
+   {
+    "rule": "Similarity: similarly, likewise, in the same way",
+    "example": "Bats use echoes to find prey. Similarly, dolphins listen for returning clicks."
+   },
+   {
+    "rule": "Emphasis (going further): in fact, indeed",
+    "example": "The cave is very dry. In fact, bread left there turns as hard as stone."
+   },
+   {
+    "rule": "Sequence/time: first, next, then, later, afterward, eventually, finally, previously, meanwhile",
+    "example": "The volunteers cleaned the beach all morning. Afterward, they sorted what they found."
+   },
+   {
+    "rule": "Replacement: instead, rather",
+    "example": "The artist doesn't use brushes. Instead, she spreads paint with cardboard."
+   },
+   {
+    "rule": "Conclusion/outcome: ultimately, in sum, overall",
+    "example": "Every trial showed the same benefit. Ultimately, regulators approved the drug."
+   }
+  ],
+  "commonTraps": [
+   "Picking a transition that \"sounds academic\" (moreover, consequently) without checking the logic.",
+   "Contrast vs. concession confusion is rarely tested as the deciding factor—check for cause or example first.",
+   "\"For example\" when the second sentence is a new point, not an instance of the first.",
+   "\"Therefore\" when the second sentence doesn't actually follow from the first."
+  ],
+  "workedExample": {
+   "passage": "The city planted thousands of trees along its streets. ______ summer temperatures in some neighborhoods dropped by several degrees.",
+   "prompt": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "However,",
+    "Therefore,",
+    "For instance,",
+    "Similarly,"
+   ],
+   "answer": "B",
+   "walkthrough": "Relationship: planting trees → cooler streets, a result. \"Therefore\" signals a result. \"However\" would need a contrast, \"For instance\" an example of the first sentence, and \"Similarly\" a parallel case."
+  }
+ },
+ {
+  "skill": "boundaries",
+  "title": "Boundaries: The Punctuation Cheat Sheet",
+  "whatItTests": "Whether you can punctuate the boundaries between clauses and phrases: periods, semicolons, commas, colons, dashes, and question marks.",
+  "howToSolve": [
+   "Look at what changes across the choices—usually just the punctuation mark.",
+   "Find the words on each side of the blank. Ask: could the part before stand alone as a sentence? Could the part after?",
+   "Two complete sentences (independent clauses) need a period, a semicolon, or a comma + FANBOYS.",
+   "If one side can't stand alone, you usually need a comma (or no punctuation at all).",
+   "Check for pairs: if a comma or dash opens extra information, the same mark must close it.",
+   "Never separate a subject from its verb or a verb from its object."
+  ],
+  "rules": [
+   {
+    "rule": "Two independent clauses: use a period or a semicolon. A comma alone creates a comma splice; no punctuation creates a run-on.",
+    "example": "The otter's fur traps air against its skin; this insulation keeps it warm. (Not: skin, this insulation...)"
+   },
+   {
+    "rule": "Semicolon = period. Use it only where a period would also work.",
+    "example": "Penguins are birds; none of them can fly."
+   },
+   {
+    "rule": "FANBOYS (for, and, nor, but, or, yet, so) joining two independent clauses: comma BEFORE the conjunction, none after.",
+    "example": "Spiders are often mistaken for insects, but they are arachnids. (Not: insects but, they...)"
+   },
+   {
+    "rule": "Conjunctive adverbs (however, therefore, moreover, consequently, instead) are not conjunctions. Between two clauses: semicolon (or period) before, comma after.",
+    "example": "Coral reefs cover little of the ocean floor; nevertheless, they support a quarter of marine species."
+   },
+   {
+    "rule": "Colon: must follow a complete independent clause. Use it to introduce a list, an explanation, or an example.",
+    "example": "Beavers build dams from three materials: sticks, mud, and stones."
+   },
+   {
+    "rule": "No colon after a verb or preposition (the list completes the clause).",
+    "example": "The kit included a map, a compass, and a knife. (Not: included: a map...)"
+   },
+   {
+    "rule": "Colon before an explanation can be followed by just a phrase; a semicolon cannot.",
+    "example": "Tardigrades enter a state called cryptobiosis: a near-total shutdown of metabolism."
+   },
+   {
+    "rule": "Nonessential elements (removable extra information) are set off by a matching pair: two commas, two dashes, or two parentheses.",
+    "example": "Lake Baikal—the deepest lake in the world—holds a fifth of Earth's unfrozen fresh water."
+   },
+   {
+    "rule": "Don't mix marks: an element opened with a comma closes with a comma; opened with a dash, closes with a dash.",
+    "example": "Venus, the second planet from the Sun, has a scorching surface. (Not: Sun—has)"
+   },
+   {
+    "rule": "Essential (restrictive) information takes no commas—especially a name right after a title or category.",
+    "example": "The Nigerian novelist Chinua Achebe published Things Fall Apart in 1958."
+   },
+   {
+    "rule": "Use a comma after an introductory phrase or dependent clause (After..., Although..., Because..., To...).",
+    "example": "After the floodwaters receded, volunteers cleared the streets."
+   },
+   {
+    "rule": "Never put a single punctuation mark between a subject and its verb, however long the subject.",
+    "example": "The tiny glass beads found near the old river crossing suggest a trade route."
+   },
+   {
+    "rule": "Never put punctuation between a verb (or preposition) and its object.",
+    "example": "The researchers tracked water temperature, salinity, and fish counts."
+   },
+   {
+    "rule": "Items in a list that already contain commas are separated by semicolons.",
+    "example": "The tour visits Kyoto, Japan; Busan, South Korea; and Taipei, Taiwan."
+   },
+   {
+    "rule": "Direct questions end with a question mark; indirect (reported) questions end with a period.",
+    "example": "Why do cats purr? / She asked why cats purr."
+   },
+   {
+    "rule": "Relative clause rule: \"which\" clauses that add extra info get commas; \"that\" clauses that identify which one get none.",
+    "example": "The Amazon, which flows through seven countries, carries the most water. / The trail that follows the river is closed."
+   }
+  ],
+  "commonTraps": [
+   "Comma splice: two complete sentences joined by just a comma.",
+   "Putting a comma AFTER \"but\" or \"and\" instead of before it.",
+   "Treating \"however\" like \"but.\"",
+   "Using a colon after an incomplete clause (\"The recipe calls for:\").",
+   "Mismatched pairs: opening with a dash and closing with a comma.",
+   "Adding a comma between a long subject and its verb because the sentence \"feels\" like it needs a pause."
+  ],
+  "workedExample": {
+   "passage": "The ancient Egyptians built the pyramids without iron ______ managed to cut and fit limestone blocks with remarkable precision.",
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "tools, they",
+    "tools; they",
+    "tools they",
+    "tools and they"
+   ],
+   "answer": "B",
+   "walkthrough": "\"The ancient Egyptians built the pyramids without iron tools\" is a complete sentence, and so is \"they managed to cut... precision.\" Two independent clauses need a period or semicolon. A is a comma splice, C is a run-on, and D lacks the comma required before \"and.\""
+  }
+ },
+ {
+  "skill": "form_structure_sense",
+  "title": "Form, Structure & Sense: The Grammar Cheat Sheet",
+  "whatItTests": "Whether verbs, pronouns, possessives, and modifiers agree with the rest of the sentence and make logical sense.",
+  "howToSolve": [
+   "Identify what changes across the choices: verb number? tense? pronoun? apostrophe? word order?",
+   "Verb questions: find the real subject (cross out prepositional phrases and other interrupters), then match number. Then check tense against time clues and nearby verbs.",
+   "Pronoun questions: find the noun the pronoun replaces and match number (its vs. their).",
+   "Apostrophe questions: ask \"Does it own something?\" If not, no apostrophe.",
+   "Modifier questions: whoever performs the action in the opening phrase must come right after the comma.",
+   "Make sure the sentence has a main verb. An -ing word or \"to + verb\" alone is not one."
+  ],
+  "rules": [
+   {
+    "rule": "Subject–verb agreement: singular subject → singular verb (is, has, shows); plural → plural (are, have, show).",
+    "example": "The rare maps in the archive attract scholars. / The collection attracts scholars."
+   },
+   {
+    "rule": "Ignore interrupters: the verb agrees with the subject, not with a noun in a phrase between them.",
+    "example": "The pattern of stripes on a zebra's coat makes flies miss. (pattern → makes)"
+   },
+   {
+    "rule": "Collective nouns (team, committee, jury, flock, collection, series) are singular.",
+    "example": "The committee meets every Tuesday."
+   },
+   {
+    "rule": "Each, every, either, neither, one, and -one/-body words are singular.",
+    "example": "Each of the volunteers receives a notebook."
+   },
+   {
+    "rule": "Inverted sentences: find the subject after the verb.",
+    "example": "Beneath the floorboards were dozens of letters. / There is a simple reason."
+   },
+   {
+    "rule": "Compound subjects with \"and\" are plural; with \"or/nor,\" match the nearer subject.",
+    "example": "Wolves and coyotes compete. / Neither the teacher nor her students know."
+   },
+   {
+    "rule": "\"The number of\" is singular; \"a number of\" is plural.",
+    "example": "The number of species is unknown. / A number of species are unknown."
+   },
+   {
+    "rule": "Pronoun–antecedent agreement: its (singular thing), their (plural).",
+    "example": "The museum reopened its doors. / The museums reopened their doors."
+   },
+   {
+    "rule": "its = possessive; it's = it is; its' is never correct. their = possessive; they're = they are; there = place / \"there is.\"",
+    "example": "It's likely that the hawk will spread its wings."
+   },
+   {
+    "rule": "Pronoun case: subjects use I/he/she/we/they; objects (after verbs and prepositions) use me/him/her/us/them. Drop the other person to test.",
+    "example": "The award went to my partner and me. / My partner and I tested the water."
+   },
+   {
+    "rule": "Possessives: singular owner adds 's (the bird's nest); plural owner ending in s adds ' (the birds' nests); plain plurals take no apostrophe.",
+    "example": "Several volunteers' notebooks were damaged, but the volunteers copied their data."
+   },
+   {
+    "rule": "Verb tense: match the time frame. Specific past time → simple past; earlier than another past event → past perfect (had + participle); future cues → will.",
+    "example": "In 1928, Fleming noticed the mold. / By 1900, scientists had identified the bacteria."
+   },
+   {
+    "rule": "Perfect tenses need the past participle (had begun, has chosen, had swum).",
+    "example": "The chef had already begun cooking."
+   },
+   {
+    "rule": "Dangling modifiers: an opening descriptive phrase must be followed immediately by the noun it describes.",
+    "example": "Raised on a farm in Iowa, Grant Wood often painted rural scenes. (Not: ..., rural scenes were often painted by Grant Wood.)"
+   },
+   {
+    "rule": "Finite vs. nonfinite: every sentence needs a main verb. -ing forms, \"to\" + verb, and \"having\" + verb can't be the main verb.",
+    "example": "The fossil, found in 1998 near a quarry, is the oldest of its kind. (Not: being the oldest)"
+   },
+   {
+    "rule": "After a complete clause, add a descriptive phrase with an -ing verb, not a second unconnected verb.",
+    "example": "The flood destroyed the bridge, leaving residents stranded. (Not: ..., left residents stranded.)"
+   },
+   {
+    "rule": "Parallel structure: items in a list or pair match in form.",
+    "example": "Volunteers feed the animals, clean the kennels, and walk the dogs."
+   },
+   {
+    "rule": "Logical comparisons: compare like with like (use \"that of\" / \"those of\").",
+    "example": "Seattle's rainfall is lower than that in New York."
+   }
+  ],
+  "commonTraps": [
+   "Matching the verb to the closest noun instead of the real subject.",
+   "Choosing \"their\" for a singular company, team, or city.",
+   "Adding an apostrophe to a plain plural (\"the plant's grew\").",
+   "Picking a choice that sounds formal but leaves the sentence without a main verb.",
+   "In modifier questions, picking a choice that starts with a possessive (\"Lin's quartet\") when the opening phrase describes the person."
+  ],
+  "workedExample": {
+   "passage": "The pattern of stripes on a zebra's coat ______ it harder for biting flies to land.",
+   "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "make",
+    "makes",
+    "have made",
+    "are making"
+   ],
+   "answer": "B",
+   "walkthrough": "Cross out the interrupter \"of stripes on a zebra's coat.\" The subject is \"pattern,\" which is singular, so the verb must be singular: \"makes.\" The other choices are all plural forms that agree with \"stripes,\" the trap noun."
+  }
+ }
+]
