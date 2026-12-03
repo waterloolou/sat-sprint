@@ -7,6 +7,7 @@ import { useStore } from '../store';
 import { C, R, sectionColor } from '../ui/theme';
 import { Bar, Btn, PopIn, Pill, fmtTime, tap } from '../ui/components';
 import { Choice, ChoiceState, GridInput, QuestionBody, checkGrid } from '../ui/QuestionView';
+import Calculator from '../ui/Calculator';
 
 export interface SessionResult {
   mode: SessionMode;
@@ -46,6 +47,8 @@ export default function SessionScreen({
   const [elapsed, setElapsed] = useState(0);
   const [xpGain, setXpGain] = useState(0);
   const [showExplain, setShowExplain] = useState(false);
+  const [calcOpen, setCalcOpen] = useState(false);
+  const [calcMounted, setCalcMounted] = useState(false);
   const started = useRef(Date.now());
   const totals = useRef({ correct: 0, ms: 0, xp: 0, missed: [] as string[], answered: 0 });
   const shake = useRef(new Animated.Value(0)).current;
@@ -162,6 +165,27 @@ export default function SessionScreen({
         >
           <Text style={{ color: over ? C.orange : C.sub, fontWeight: '800', fontVariant: ['tabular-nums'] }}>⏱ {fmtTime(elapsed)}</Text>
         </View>
+        {q.section === 'math' ? (
+          <Pressable
+            onPress={() => {
+              tap();
+              setCalcMounted(true);
+              setCalcOpen((o) => !o);
+            }}
+            hitSlop={8}
+            style={{
+              marginLeft: 8,
+              paddingHorizontal: 9,
+              paddingVertical: 4,
+              borderRadius: 99,
+              backgroundColor: calcOpen ? C.primary : C.bg2,
+              borderWidth: 1,
+              borderColor: calcOpen ? C.primary : C.border,
+            }}
+          >
+            <Text style={{ fontSize: 15 }}>🧮</Text>
+          </Pressable>
+        ) : null}
       </View>
 
       <ScrollView ref={scrollRef} contentContainerStyle={{ padding: 16, paddingBottom: 40 }} keyboardShouldPersistTaps="handled">
@@ -252,6 +276,7 @@ export default function SessionScreen({
           <Btn label="Check" onPress={check} disabled={!canCheck} />
         )}
       </View>
+      {calcMounted ? <Calculator visible={calcOpen && q.section === 'math'} onClose={() => setCalcOpen(false)} /> : null}
     </View>
   );
 }
